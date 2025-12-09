@@ -1,0 +1,12 @@
+{
+  "name": "static-site",
+  "version": "1.0.0",
+  "description": "Simple static landing page and blog rendered from Markdown.",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "python -m http.server 8000"
+  },
+  "author": "",
+  "license": "MIT"
+}
+
